@@ -1,0 +1,4 @@
+interface:
+  display_name: "Editable PPTX Production"
+  short_description: "Editable PPTX deck workflow and QA"
+  default_prompt: "Use this skill to create a polished editable PPTX from my presentation brief, outline, source materials, and optional visual assets, then render and QA it before delivery."
